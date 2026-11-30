@@ -114,8 +114,9 @@ Kept: Willy Rodriguez - Spirit Number - 05 Old Family Buffet.mp3
 
 Current: Willy Rodriguez - Spirit Number - 06 My Sunny Waifu
 New name (Title - Artist), or Enter to keep: 
-Kept: Willy Rodriguez - Spirit Number - 06 My Sunny Waifu.mp3```
-
+Kept: Willy Rodriguez - Spirit Number - 06 My Sunny Waifu.mp3
+```
+# Milestones and Goals
 - [x] create folder structure
 - [x] figure out naming structure and logic
 - [x] convert files to mp3s
