@@ -32,44 +32,7 @@ Output #0, mp3, to 'post/Willy Rodriguez - Spirit Number - 06 My Sunny Waifu.mp3
     TALB            : Spirit Number
     TRCK            : 6
     TPE2            : Willy Rodriguez
-    UNSYNCEDLYRICS  : (Sunny: Why can't I be her!!! Why can't I be cool like Her!!! PLEASE!!!! I WANNA BE HER!!!! I'm going to impulsively get my hair cut like this soon I just know it!!! I JUST KNOW IT!!! IF ONLY.... JUST ONLY!!! I COULD BE HER.... *SCREAM*)
-                    : 
-                    : WHOOO!!!!
-                    : 
-                    : OOOOOO's x4
-                    : 
-                    : she don't wanna do it, just like the movies (EY EY)
-                    : want something special, I want some bussy (EY EY)
-                    : femboys are crazy, just so amazing (EY EY)
-                    : men want attention, I'm gonna give it (EY EY)
-                    : 
-                    : (AND MAYBE HE'll LOVE ME
-                    : AND HUG ME, AND HOLD ME
-                    : IF ONLY, IF ONLY
-                    : HE WOULD, NOTICE ME) X2
-                    : *SCREAM*
-                    : 
-                    : (Sunny: GRRR NO FREE T SHIRT
-                    : Willy: You will regret this one day you'll roll your eyes at me now sunny but Believe me you're not getting my money.
-                    : Sunny: NO I TAKE THE ROLLING EYES BACK!!!! I APOLOGIZE
-                    : Willy: It's already set in motion.... GET FUCKED FEMBOY!!!
-                    : SUNNY: I'M GOING TO DIE AREN'T I
-                    : WILLY: ILL FIND YOU, YOU'RE FUCKING DEAD YOU HEAR ME!! DEAD!!! FUCKING DEAD!!!!!!!!!)
-                    : 
-                    : she's my onlyyy
-                    : My one and onlyyy
-                    : she's my Buddy
-                    : SHE"S MY SUNNY
-                    : She's my WAIFFUUUUUUUUUUUU
-                    : She's my WAIFFUUUUUUUUUUUU (mark my words mother fucker I'll find you)
-                    : She's my WAIFFUUUUUUUUUUUU
-                    : She's my WAIFFUUUUUUUUUUUU( Mark my mother fucking words I'll find you)
-                    : She's my WAIFFUUUUUUUUUUUU
-                    : She's my WAIFFUUUUUUUUUUUU (Mark my mother fucking words I'll Love you)
-                    : She's my WAIFFUUUUUUUUUUUU
-                    : She's my WAIFFUUUUUUUUUUUU
-                    : ( I'm NOT GAY IM NOT GAY I"m SORRY IM SORRY IM SORRY)
-                    : (Sunny used to have a femboy account where he used to post pictures of his dick... but he deleted all of the pictures.... so.... I don't.... I don't know what I'm supposed to masturbate to now....)
+    UNSYNCEDLYRICS  : (lyrics removed due to profane nature)
                     : 
                     : *all the talking bits in this we're taken from Instagram stories Sunny Wrote or conversations I had with him*
     TSSE            : Lavf63.1.102
