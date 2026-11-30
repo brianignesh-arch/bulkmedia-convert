@@ -85,3 +85,6 @@ Kept: Willy Rodriguez - Spirit Number - 06 My Sunny Waifu.mp3
 - [x] convert files to mp3s
 - [x] create renaming structure and formatting
 - [x] create video and .README
+
+# Video/Demo Link
+https://youtu.be/aT9FcLjTU_Y
